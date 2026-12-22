@@ -70,6 +70,10 @@ h1{margin-bottom:24px;font-size:clamp(38px,5.6vw,66px);font-weight:600;letter-sp
 .results-list{display:grid;gap:10px;max-width:680px}
 .results-list li{display:flex;gap:12px;align-items:baseline;font-size:15px;line-height:1.55;color:var(--text-strong);font-variant-numeric:tabular-nums}
 .results-list li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--accent);transform:translateY(-2px)}
+.certs-lead{margin:0 0 20px;max-width:620px;font-size:16px;line-height:1.6;color:var(--text)}
+.cert-code{align-self:flex-start;padding:6px 12px;border-radius:999px;background:var(--accent-soft);font-family:var(--font-mono);font-size:var(--fs-note);font-weight:500;letter-spacing:0.08em;color:var(--accent)}
+.cert-meta{margin:0 0 14px;font-size:14px;line-height:1.5;color:var(--text-sub)}
+.cert-text{margin:0;font-size:var(--fs-body);line-height:1.55;color:var(--text-strong)}
 @media (max-width:720px){.steps{grid-template-columns:1fr}}
 @media (prefers-reduced-motion: reduce){.cta,.copy{transition:none}.cta:hover,.copy:hover{transform:none}}
 </style>
@@ -203,6 +207,25 @@ h1{margin-bottom:24px;font-size:clamp(38px,5.6vw,66px);font-weight:600;letter-sp
           </ul>
         </section>
 
+        <section class="section" id="certifications" aria-labelledby="ct-h">
+          <h2 class="eyebrow" id="ct-h" data-i18n="ct_label">Certifications</h2>
+          <p class="certs-lead" data-i18n="ct_lead">Certified by Anthropic at the professional level for designing and building production systems on Claude.</p>
+          <ul class="packages">
+            <li class="package">
+              <span class="cert-code">CCAR-P</span>
+              <h3 lang="en">Claude Certified Architect&nbsp;– Professional</h3>
+              <p class="cert-meta">Anthropic · <time datetime="2026-11" data-i18n="ct1_date">November 2026</time></p>
+              <p class="cert-text" data-i18n="ct1_d">End-to-end Claude solution design: agentic and multi-agent architectures, evaluation, guardrails, and cost-performance trade-offs.</p>
+            </li>
+            <li class="package">
+              <span class="cert-code">CCDV-P</span>
+              <h3 lang="en">Claude Certified Developer&nbsp;– Professional</h3>
+              <p class="cert-meta">Anthropic · <time datetime="2026-12" data-i18n="ct2_date">December 2026</time></p>
+              <p class="cert-text" data-i18n="ct2_d">Running Claude agents in production: orchestration, observability, incident debugging, runtime security, and cost and latency optimization.</p>
+            </li>
+          </ul>
+        </section>
+
         <section class="section" aria-labelledby="st-h">
           <h2 class="eyebrow" id="st-h" data-i18n="steps_label">How we work</h2>
           <ol class="steps">
@@ -272,7 +295,11 @@ window.I18N = {
     res_label: 'Recent results',
     r1_text: 'AI candidate matching for a recruitment software company: good matches up from 44% to 70%.',
     r2_text: 'Cloud costs: monthly bill forecast to drop about 42%.',
-    r3_text: 'AI customer-service agent for a training company.'
+    r3_text: 'AI customer-service agent for a training company.',
+    ct_label: 'Certifications',
+    ct_lead: 'Certified by Anthropic at the professional level for designing and building production systems on Claude.',
+    ct1_date: 'November 2026', ct1_d: 'End-to-end Claude solution design: agentic and multi-agent architectures, evaluation, guardrails, and cost-performance trade-offs.',
+    ct2_date: 'December 2026', ct2_d: 'Running Claude agents in production: orchestration, observability, incident debugging, runtime security, and cost and latency optimization.'
   },
   fr: {
     title: 'rimovy.ch | Logiciels et IA pour fondateurs et petites entreprises',
@@ -305,7 +332,11 @@ window.I18N = {
     res_label: 'Résultats récents',
     r1_text: 'Matching IA de candidats pour un éditeur de logiciels de recrutement : profils pertinents passés de 44 % à 70 %.',
     r2_text: 'Coûts cloud : facture mensuelle en baisse d’environ 42 % selon les prévisions.',
-    r3_text: 'Agent IA de service client pour un organisme de formation.'
+    r3_text: 'Agent IA de service client pour un organisme de formation.',
+    ct_label: 'Certifications',
+    ct_lead: 'Certifications Anthropic de niveau professionnel pour la conception et le développement de systèmes de production basés sur Claude.',
+    ct1_date: 'novembre 2026', ct1_d: 'Conception de solutions Claude de bout en bout : architectures agentiques et multi-agents, évaluation, garde-fous et arbitrages entre coût et performance.',
+    ct2_date: 'décembre 2026', ct2_d: 'Exploitation d’agents Claude en production : orchestration, observabilité, analyse d’incidents, sécurité à l’exécution, optimisation des coûts et de la latence.'
   },
   uk: {
     title: 'rimovy.ch | Програмні продукти та AI для засновників і малого бізнесу',
@@ -338,7 +369,11 @@ window.I18N = {
     res_label: 'Останні результати',
     r1_text: 'AI-підбір кандидатів для компанії, що робить софт для рекрутингу: частка відповідних кандидатів зросла з 44% до 70%.',
     r2_text: 'Витрати на хмару: за прогнозом, щомісячний рахунок зменшиться приблизно на 42%.',
-    r3_text: 'AI-агент служби підтримки для навчальної компанії.'
+    r3_text: 'AI-агент служби підтримки для навчальної компанії.',
+    ct_label: 'Сертифікації',
+    ct_lead: 'Сертифікації Anthropic професійного рівня з проєктування та розробки продакшен-систем на основі Claude.',
+    ct1_date: 'листопад 2026', ct1_d: 'Проєктування рішень на Claude від початку до кінця: агентні та мультиагентні архітектури, оцінювання якості, захисні обмеження, баланс вартості й продуктивності.',
+    ct2_date: 'грудень 2026', ct2_d: 'Робота агентів Claude у продакшені: оркестрація, спостережуваність, розбір інцидентів, безпека під час виконання, оптимізація витрат і затримок.'
   },
   ru: {
     title: 'rimovy.ch | Программные продукты и AI для основателей и малого бизнеса',
@@ -371,7 +406,11 @@ window.I18N = {
     res_label: 'Недавние результаты',
     r1_text: 'AI-подбор кандидатов для компании, которая делает софт для рекрутинга: доля подходящих кандидатов выросла с 44% до 70%.',
     r2_text: 'Расходы на облако: по прогнозу, ежемесячный счёт снизится примерно на 42%.',
-    r3_text: 'AI-агент службы поддержки для учебной компании.'
+    r3_text: 'AI-агент службы поддержки для учебной компании.',
+    ct_label: 'Сертификации',
+    ct_lead: 'Сертификации Anthropic профессионального уровня по проектированию и разработке продакшен-систем на основе Claude.',
+    ct1_date: 'ноябрь 2026', ct1_d: 'Проектирование решений на Claude от начала до конца: агентные и мультиагентные архитектуры, оценка качества, защитные ограничения, баланс стоимости и производительности.',
+    ct2_date: 'декабрь 2026', ct2_d: 'Работа агентов Claude в продакшене: оркестрация, наблюдаемость, разбор инцидентов, безопасность во время выполнения, оптимизация затрат и задержек.'
   }
 };
 </script>
